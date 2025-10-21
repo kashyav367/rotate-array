@@ -1,0 +1,16 @@
+//  3. Rotate Array 
+
+// Problem: 
+// Given an array nums, rotate the array to the right by k steps. 
+
+// Example: 
+
+// Input: nums = [1,2,3,4,5,6,7], k = 3 
+
+// Output: [5,6,7,1,2,3,4] 
+
+// Constraints: 
+
+// ● 1 <= nums.length <= 10^5 
+// ● -10^9 <= nums[i] <= 10^9 
+// ● 0 <= k <= 10^9
